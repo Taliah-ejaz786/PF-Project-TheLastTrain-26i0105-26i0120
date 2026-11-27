@@ -1,6 +1,5 @@
 #include "level.h"
 #include "util.h"
-
 #include <fstream>
 #include <cstring>
 #include <cstdlib>
