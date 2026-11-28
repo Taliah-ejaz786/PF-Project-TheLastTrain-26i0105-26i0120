@@ -118,15 +118,15 @@ goals[OBJ_MISSION_FAILED]=true;
 
 static void printHelp(){
 cout << "\nCommands:\n"
-cout<< "move <floor> <room> e.g.'move 2 1' or 'move F2-R1'\n"
-cout<< "  inspect          search the current room\n"
-cout<< "  collect <symbol> e.g. 'collect <'\n"
-cout<< "  use <symbol>     e.g. 'use *'  ('use ^' prepares the train in F5-R2)\n"
-cout<< "  unlock <code>    open the cabinet in F5-R1\n"
-cout <<"  map              show the building\n"
-cout<< "  goals            show the objectives checklist\n"
-cout<< "  save / load      save or resume your game\n"
-cout<< "  help / quit\n";
+     << "move <floor> <room> e.g.'move 2 1' or 'move F2-R1'\n"
+     << "  inspect          search the current room\n"
+     << "  collect <symbol> e.g. 'collect <'\n"
+     << "  use <symbol>     e.g. 'use *'  ('use ^' prepares the train in F5-R2)\n"
+     << "  unlock <code>    open the cabinet in F5-R1\n"
+     <<"  map              show the building\n"
+     << "  goals            show the objectives checklist\n"
+     << "  save / load      save or resume your game\n"
+     << "  help / quit\n";
 }
 
 // handleMoveCommand
@@ -138,7 +138,7 @@ const char links[NUM_FLOORS][ROOMS_PER_FLOOR - 1],
 const char bag[MAX_INVENTORY_CAPACITY], int bagCount,
 int& tripsLeft, bool lift2Ready){
 if (!roomInRange(targetFloor, targetRoom)){
-cout << "That room does not exist (floors 1-" << NUM_FLOOR<< ", rooms 1-" << ROOMS_PER_FLOOR << ").\n";
+cout << "That room does not exist (floors 1-" << NUM_FLOORS<< ", rooms 1-" << ROOMS_PER_FLOOR << ").\n";
 return false;
 }
 if (targetFloor==currentFloor && targetRoom==currentRoom){
@@ -523,7 +523,7 @@ handleMoveCommand(f, r, floorNow, roomNow, energyLeft, timeLeft, links, bag, bag
  }
 } 
 else if (strcmp(cmd, "inspect")==0){
-if (handleInspectCommand(floorNow, roomNow, energyLeft, timeLeft, roomItems,vitemCount[floorNow - 1][roomNow - 1], goals, points)){
+if (handleInspectCommand(floorNow, roomNow, energyLeft, timeLeft, roomItems,itemCount[floorNow - 1][roomNow - 1], goals, points)){
 renderRoomDetails(floorNow, roomNow, roomItems, itemCount[floorNow - 1][roomNow - 1]);
  }
 } 
