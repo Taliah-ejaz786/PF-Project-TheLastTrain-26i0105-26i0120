@@ -225,9 +225,10 @@ roomOut=value[4] - '0';
 else if (strcmp(key, "INITIAL_INVENTORY")==0){
  if (strcmp(value, "NONE")!=0){
   for(int i=0; value[i]!='\0'; i++){
-   if (isKnownEntity(value[i]) && bagCount < MAX_INVENTORY_CAPACITY)
+   if (isKnownEntity(value[i]) && bagCount < MAX_INVENTORY_CAPACITY){
      bag[bagCount] = value[i];
      bagCount++;
+   }
   }
  }
 } 
