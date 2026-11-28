@@ -73,7 +73,7 @@ return conn==CONN_DOOR || conn==CONN_WINDOW || conn==CONN_LOCKED_DOOR;
 static char readConnector(char prev, char cur){
 // "L1" in the map is the Lift 1 shaft (NOT a locked door). It joins floors 1
 // 2 vertically, so there is no direct horizontal passage between R2 and R3.
-if s(prev=='L' && cur=='1')
+if (prev=='L' && cur=='1')
 return CONN_NONE;
 if (cur==CONN_DOOR || cur==CONN_WINDOW || cur==CONN_LOCKED_DOOR || cur==CONN_SOLID_WALL){
 return cur;
