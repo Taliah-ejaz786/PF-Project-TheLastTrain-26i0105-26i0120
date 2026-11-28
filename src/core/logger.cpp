@@ -119,8 +119,7 @@ tmpRoom = atoi(value);
 else if (strcmp(key, "ENERGY")==0){
 tmpEnergy = atoi(value);
 } 
-el
-se if (strcmp(key, "TIME")==0){
+else if (strcmp(key, "TIME")==0){
 tmpTime = atoi(value);
 } 
 else if (strcmp(key, "SCORE")==0){
