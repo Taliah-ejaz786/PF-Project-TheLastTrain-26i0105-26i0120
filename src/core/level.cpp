@@ -3,7 +3,7 @@
 #include <fstream>
 #include <cstring>
 #include <cstdlib>
-
+using namespace std;
 // Map parsing and verification
 
 const int MAX_MAP_LINES = 64;
