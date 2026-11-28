@@ -9,7 +9,7 @@
 #include <cstdio>
 #include <cstring>
 #include <filesystem>
-
+using namespace std;
 // Modular simulation loop using primitive variables
 
 static const char* SAVE_FILE="out/savegame.txt";
