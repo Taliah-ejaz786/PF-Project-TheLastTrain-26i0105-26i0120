@@ -2,6 +2,8 @@
 #include "util.h"
 #include "physics.h"
 #include<cstring>
+using namespace std;
+
 // Door lock mechanics, lifts, and cabinet verification
 // The secret cabinet code (digits found in F3-R2, F4-R3 and F5-R1)
 static const char* SECRET_CODE = "427";
