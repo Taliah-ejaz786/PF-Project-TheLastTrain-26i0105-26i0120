@@ -15,42 +15,42 @@ return floorNo >= 1 && floorNo <= NUM_FLOORS && roomNo >= 1 && roomNo <= ROOMS_P
 //   'D' door, 'W' window, 'L' locked door, 'S' stairs, '1' Lift 1, '2' Lift 2.
 // Returns false (and a wall / no-link type) if the player cannot go there directly.
 
-bool isDirectlyConnected(int fromF, int fromR, int toF, int toR,const char sideLinks[NUM_FLOORS][ROOMS_PER_FLOOR - 1],char& outConnType){
+bool isDirectlyConnected(int fromFloor, int fromRoom, int toFloor, int toRoom,const char sideLinks[NUM_FLOORS][ROOMS_PER_FLOOR - 1],char& outConnType){
 outConnType = CONN_NONE;
-if (!roomExists(fromF, fromR) || !roomExists(toF, toR)) 
+if (!roomExists(fromFloor, fromRoom) || !roomExists(toFloor, toRoom)) 
 return false;
-if (fromF==toF && fromR==toR) 
+if (fromFloor==toFloor && fromRoom==toRoom) 
 return false;
 
 // Same floor: next-door rooms use the connector read from building.txt
-if (fromF==toF){
-if (toR==fromR + 1) 
-outConnType=sideLinks[fromF - 1][fromR - 1];
-else if (toR==fromR - 1) 
-outConnType = sideLinks[fromF - 1][toR - 1];
+if (fromFloor==toFloor){
+if (toRoom==fromRoom + 1) 
+outConnType=sideLinks[fromFloor - 1][fromRoom - 1];
+else if (toRoom==fromRoom - 1) 
+outConnType = sideLinks[fromFloor - 1][toRoom - 1];
 else 
 return false;
 return outConnType == CONN_DOOR || outConnType == CONN_WINDOW || outConnType == CONN_LOCKED_DOOR;
 }
-int low  = (fromF < toF) ? fromF : toF;
-int high = (fromF < toF) ? toF : fromF;
+int low  = (fromFloor < toFloor) ? fromFloor : toFloor;
+int high = (fromFloor < toFloor) ? toFloor : fromFloor;
 
 // Stairs in R1: F1-F2, F2-F3 and F4-F5
-if (fromR == 1 && toR == 1 && high == low + 1 && low != 3){ 
+if (fromRoom == 1 && toRoom == 1 && high == low + 1 && low != 3){ 
 outConnType = LINK_STAIR;
 return true;
 }
 
 // Lift 1: floors 1 and 2, rooms R2 or R3
-if (low==1 && high==2 && (fromR==2 || fromR==3) && (toR==2 || toR==3)){
+if (low==1 && high==2 && (fromRoom==2 || fromRoom==3) && (toRoom==2 || toRoom==3)){
 outConnType = LINK_LIFT1;
 return true;
 }
 
 // Lift 2: floors 2, 4 and 5, room R4 (it skips floor 3)
-bool fromOk = (fromF == 2 || fromF == 4 || fromF == 5);
-bool toOk = (toF == 2 || toF == 4 || toF == 5);
-if (fromR == 4 && toR == 4 && fromOk && toOk) {
+bool fromOk = (fromFloor == 2 || fromFloor == 4 || fromFloor == 5);
+bool toOk = (toFloor == 2 || toFloor == 4 || toFloor == 5);
+if (fromRoom == 4 && toRoom == 4 && fromOk && toOk) {
 outConnType = LINK_LIFT2;
 return true;
 }
@@ -105,7 +105,8 @@ return false;
 }
 
 bool addItem(char bag[MAX_INVENTORY_CAPACITY], int& bagCount, char itemSymbol) {
-if (bagCount < 0 || bagCount >= MAX_INVENTORY_CAPACITY) return false;   // full
+if (bagCount < 0 || bagCount >= MAX_INVENTORY_CAPACITY) 
+return false;   // full
 bag[bagCount] = itemSymbol;
 bagCount++;
 return true;

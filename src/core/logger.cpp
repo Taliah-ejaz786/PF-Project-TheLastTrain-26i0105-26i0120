@@ -5,7 +5,7 @@
 #include <cstdio>
 #include <cstdlib>
 using namespace std;
-// File persistence for savegame.txt and game_summary.txt using primitive variables
+// File persistence for save game.txt and game_summary. txt using primitive variables
 // Private helpers
 // Removes spaces / tabs / line endings from both ends of a string.
 static void cleanText(char* s){
@@ -21,7 +21,7 @@ if (start>0)
 memmove(s, s+start, strlen(s+start) + 1);
 }
 static const char* yesNo(bool value){
-return value ? "YES" : "NO";
+return value? "YES" : "NO";
 }
 // save Game State To File
 // Writes one "KEY: value" line per item. Returns false if the file cannot be written.

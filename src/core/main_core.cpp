@@ -20,24 +20,24 @@ bool objectives[NUM_OBJECTIVES] = { false };
 
 // Building Connectivity & Entity Parallel Matrices
 char horizontalConn[NUM_FLOORS][ROOMS_PER_FLOOR - 1];
-char roomEntities[NUM_FLOORS][ROOMS_PER_FLOOR][MAX_ENTITIES_PER_ROOM];
-int entityCounts[NUM_FLOORS][ROOMS_PER_FLOOR] = { 0 };
+char roomItems[NUM_FLOORS][ROOMS_PER_FLOOR][MAX_ENTITIES_PER_ROOM];
+int itemsCounts[NUM_FLOORS][ROOMS_PER_FLOOR] = { 0 };
 
 const char* mapFile = "data/building.txt";
-const char* initStateFile = "data/initial-state.txt";
-if (!loadBuildingMap(mapFile, horizontalConn, roomEntities, entityCounts)){
+const char* stateFile = "data/initial-state.txt";
+if (!loadBuildingMap(mapFile, horizontalConn, roomItems, itemsCounts)){
 cerr << "Error: Could not load " << mapFile << "\n";
 return 1;
 }
 
-if (!loadInitialState(initStateFile, playerFloor, playerRoom, energy, time, score,inventory, inventoryCount, objectives, emergencyTripsLeft)) {
-cerr << "Error: Could not load " << initStateFile << "\n";
+if (!loadInitialState(stateFile, playerFloor, playerRoom, energy, time, score,inventory, inventoryCount, objectives, emergencyTripsLeft)) {
+cerr << "Error: Could not load " << stateFile << "\n";
 return 1;
 }
 
 cout << " THE LAST TRAIN - SIMULATION INITIALIZED   \n";
 
-runSimulation(playerFloor, playerRoom, energy, time, score,inventory, inventoryCount, objectives, emergencyTripsLeft,horizontalConn, roomEntities, entityCounts);
+runSimulation(playerFloor, playerRoom, energy, time, score,inventory, inventoryCount, objectives, emergencyTripsLeft,horizontalConn, roomItems, itemsCounts);
 
     return 0;
 }

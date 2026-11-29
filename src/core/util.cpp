@@ -41,12 +41,12 @@ bool stringEquals(const char* a, const char* b) {
 
 // Prints a title between two lines
 void printHeader(const char* title) {
-    std::cout << "\n===========================================\n";
-    std::cout << " " << (title != nullptr ? title : "") << "\n";
-    std::cout << "===========================================\n";
+    cout << "\n===========================================\n";
+    cout << " " << (title != nullptr ? title : "") << "\n";
+    cout << "===========================================\n";
 }
 
 // Clears the terminal (works on Linux, macOS and modern Windows terminals)
 void clearScreen() {
-    std::cout << "\033[2J\033[H";
+    cout << "\033[2J\033[H";
 }

@@ -4,8 +4,8 @@
 #include <cstring>
 #include <cstdlib>
 using namespace std;
-// Map parsing and verification
 
+// Map parsing and verification
 const int MAX_MAP_LINES = 64;
 
 // Remove'\r', '\n', spaces and tabs 
@@ -91,17 +91,17 @@ return strcmp(value, "YES")==0;
 
 bool loadBuildingMap(const char* filename,
 char sideLinks[NUM_FLOORS][ROOMS_PER_FLOOR - 1],
-char roomContents[NUM_FLOORS][ROOMS_PER_FLOOR][MAX_ENTITIES_PER_ROOM],
-int contentCount[NUM_FLOORS][ROOMS_PER_FLOOR]){
-// start from emty building
+char roomItems[NUM_FLOORS][ROOMS_PER_FLOOR][MAX_ENTITIES_PER_ROOM],
+int itemsCount[NUM_FLOORS][ROOMS_PER_FLOOR]){
+// start from empty building
 for (int f=0; f<NUM_FLOORS; f++){
 for (int c=0; c<ROOMS_PER_FLOOR - 1; c++){
 sideLinks[f][c] = CONN_NONE;
 }
 for (int r=0; r<ROOMS_PER_FLOOR; r++){
-contentCount[f][r]=0;
+itemsCount[f][r]=0;
 for (int e=0; e<MAX_ENTITIES_PER_ROOM; e++){
-roomContents[f][r][e] = ENT_NONE;
+roomItems[f][r][e] = ENT_NONE;
   }
  }
 }
@@ -146,14 +146,14 @@ sideLinks[f][r]=readConnector(charAt(line, col + 9),charAt(line, col + 10));
 // Objects of this room.
 for (int c=col - 1; c<=col+9; c++){
 char ch=charAt(below, c);
-if (isKnownEntity(ch) && contentCount[f][r] < MAX_ENTITIES_PER_ROOM){
-roomContents[f][r][contentCount[f][r]] = ch;
-contentCount[f][r]++;
+if (isKnownEntity(ch) && itemsCount[f][r] < MAX_ENTITIES_PER_ROOM){
+roomItems[f][r][itemsCount[f][r]] = ch;
+itemsCount[f][r]++;
 }
 // The spec says F1-R4 holds TWO Energy Packs, but the map shows one ')'
-if (ch==ENT_ENERGY_PACK && contentCount[f][r] < MAX_ENTITIES_PER_ROOM){
-roomContents[f][r][contentCount[f][r]]=ch;
-contentCount[f][r]++;
+if (ch==ENT_ENERGY_PACK && itemsCount[f][r] < MAX_ENTITIES_PER_ROOM){
+roomItems[f][r][itemsCount[f][r]]=ch;
+itemsCount[f][r]++;
     }
    }
   }
@@ -300,8 +300,8 @@ return isPassable(leftConn) || isPassable(rightConn);
 
 // getEntityName: readable name for a map symbol
 
-const char* getEntityName(char entitySymbol){
-switch (entitySymbol){
+const char* getEntityName(char itemSymbol){
+switch (itemSymbol){
 case ENT_MASTER_KEY:         
  return "Master Key";
 case ENT_ENERGY_PACK:        
