@@ -2,23 +2,23 @@
         THE LAST TRAIN - GAME SUMMARY
 =========================================
 Result           : DEFEAT
-Final score      : 60 / 520
-Energy remaining : 27
+Final score      : 120 / 520
+Energy remaining : 0
 Time remaining   : 0
 
---- Objective checklist ---
+Objective checklist
 Master Key collected    : YES
 Clue digit 4 found      : YES
-Clue digit 2 found      : NO
-Clue digit 7 found      : NO
-Cabinet unlocked        : NO
-Train Key acquired      : NO
+Clue digit 2 found      : YES
+Clue digit 7 found      : YES
+Cabinet unlocked        : YES
+Train Key acquired      : YES
 Fuse installed          : YES
 Lift Pass collected     : YES
 Passenger rescued       : NO
 Cat secured             : NO
 Train prepared/boarded  : NO
 
---- Session audit ---
-Objectives completed : 4 / 11
+Session audit
+Objectives completed : 8 / 11
 Mission outcome      : The mission failed before the train could leave.
