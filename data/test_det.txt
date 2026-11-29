@@ -1,0 +1,33 @@
+1 1
+move 1 2
+collect <
+inspect
+move 1 1
+move 2 1
+move 3 1
+move 3 2
+inspect
+collect *
+move 3 3
+move 3 4
+use *
+collect (
+goals
+save
+move 3 3
+move 3 2
+move 3 1
+move 2 1
+move 1 1
+move 1 2
+move 2 2
+move 1 2
+move 2 2
+move 1 2
+move 2 2
+move 1 2
+move 2 2
+move 1 2
+move 2 2
+move 1 2
+move 2 2

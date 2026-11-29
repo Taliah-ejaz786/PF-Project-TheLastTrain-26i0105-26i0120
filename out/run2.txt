@@ -1,0 +1,395 @@
+===========================================
+ THE LAST TRAIN - SIMULATION INITIALIZED   
+===========================================
+
+Choose your starting room (e.g. '1 1' or 'F1-R1'), or type 'load': 
+Commands:
+  move <floor> <room>   e.g. 'move 2 1' or 'move F2-R1'
+  inspect               search the current room
+  collect <symbol>      e.g. 'collect <'
+  use <symbol>          e.g. 'use *'  ('use ^' prepares the train in F5-R2)
+  unlock <code>         open the cabinet in F5-R1
+  map                   show the building
+  goals                 show the objectives checklist
+  save / load           save or resume your game
+  help / quit
+
+===========================================
+ Location : F1-R1 (Entrance Lobby)
+ Energy   : 100/100 [####################]
+ Time     : 50/50 [####################]
+ Score    : 0
+ Lift 2 emergency trips left: 0
+ Inventory (0/10): empty
+===========================================
+
+Command: You move to F1-R2 (-3 Energy, -2 Time).
+
+===========================================
+ Location : F1-R2 (Reception)
+ Energy   : 97/100 [###################.]
+ Time     : 48/50 [###################.]
+ Score    : 0
+ Lift 2 emergency trips left: 0
+ Inventory (0/10): empty
+===========================================
+
+Command: You pick up the Master Key (-1 Energy, -1 Time).
+
+===========================================
+ Location : F1-R2 (Reception)
+ Energy   : 96/100 [###################.]
+ Time     : 47/50 [##################..]
+ Score    : 10
+ Lift 2 emergency trips left: 0
+ Inventory (1/10): Master Key [<]
+===========================================
+
+Command: 
+You search F1-R2 (Reception).
+  There is nothing here.
+
+===========================================
+ Location : F1-R2 (Reception)
+ Energy   : 95/100 [###################.]
+ Time     : 46/50 [##################..]
+ Score    : 10
+ Lift 2 emergency trips left: 0
+ Inventory (1/10): Master Key [<]
+===========================================
+
+Command: You move to F1-R1 (-3 Energy, -2 Time).
+
+===========================================
+ Location : F1-R1 (Entrance Lobby)
+ Energy   : 92/100 [##################..]
+ Time     : 44/50 [#################...]
+ Score    : 10
+ Lift 2 emergency trips left: 0
+ Inventory (1/10): Master Key [<]
+===========================================
+
+Command: You move to F2-R1 (-2 Energy, -1 Time).
+
+===========================================
+ Location : F2-R1 (Lounge)
+ Energy   : 90/100 [##################..]
+ Time     : 43/50 [#################...]
+ Score    : 10
+ Lift 2 emergency trips left: 0
+ Inventory (1/10): Master Key [<]
+===========================================
+
+Command: You move to F3-R1 (-2 Energy, -1 Time).
+
+===========================================
+ Location : F3-R1 (Stairwell Annex)
+ Energy   : 88/100 [#################...]
+ Time     : 42/50 [################....]
+ Score    : 10
+ Lift 2 emergency trips left: 0
+ Inventory (1/10): Master Key [<]
+===========================================
+
+Command: You move to F3-R2 (-2 Energy, -1 Time).
+
+===========================================
+ Location : F3-R2 (Security Vestibule)
+ Energy   : 86/100 [#################...]
+ Time     : 41/50 [################....]
+ Score    : 10
+ Lift 2 emergency trips left: 0
+ Inventory (1/10): Master Key [<]
+===========================================
+
+Command: >> You discovered Clue Digit 4! (+10 points)
+
+You search F3-R2 (Security Vestibule).
+  You can see:
+   4  Clue Digit 4
+   *  Fuse
+
+===========================================
+ Location : F3-R2 (Security Vestibule)
+ Energy   : 85/100 [#################...]
+ Time     : 40/50 [################....]
+ Score    : 20
+ Lift 2 emergency trips left: 0
+ Inventory (1/10): Master Key [<]
+===========================================
+
+Command: You pick up the Fuse (-1 Energy, -1 Time).
+
+===========================================
+ Location : F3-R2 (Security Vestibule)
+ Energy   : 84/100 [################....]
+ Time     : 39/50 [###############.....]
+ Score    : 20
+ Lift 2 emergency trips left: 0
+ Inventory (2/10): Master Key [<], Fuse [*]
+===========================================
+
+Command: You move to F3-R3 (-3 Energy, -2 Time).
+
+===========================================
+ Location : F3-R3 (Animal Room)
+ Energy   : 81/100 [################....]
+ Time     : 37/50 [##############......]
+ Score    : 20
+ Lift 2 emergency trips left: 0
+ Inventory (2/10): Master Key [<], Fuse [*]
+===========================================
+
+Command: You move to F3-R4 (-2 Energy, -1 Time).
+
+===========================================
+ Location : F3-R4 (Control Room)
+ Energy   : 79/100 [###############.....]
+ Time     : 36/50 [##############......]
+ Score    : 20
+ Lift 2 emergency trips left: 0
+ Inventory (2/10): Master Key [<], Fuse [*]
+===========================================
+
+Command: You insert the Fuse into the Control Panel. (+20 points)
+
+===========================================
+ Location : F3-R4 (Control Room)
+ Energy   : 78/100 [###############.....]
+ Time     : 35/50 [##############......]
+ Score    : 40
+ Lift 2 emergency trips left: 0
+ Inventory (1/10): Master Key [<]
+===========================================
+
+Command: You pick up the Lift Pass (-1 Energy, -1 Time).
+>> Lift 2 is now fully operational!
+
+===========================================
+ Location : F3-R4 (Control Room)
+ Energy   : 77/100 [###############.....]
+ Time     : 34/50 [#############.......]
+ Score    : 60
+ Lift 2 emergency trips left: 0
+ Inventory (2/10): Master Key [<], Lift Pass [(]
+===========================================
+
+Command: 
+--- OBJECTIVES ---
+  [X] Master Key collected
+  [X] Clue digit 4 found
+  [ ] Clue digit 2 found
+  [ ] Clue digit 7 found
+  [ ] Cabinet unlocked
+  [ ] Train Key acquired
+  [X] Fuse installed
+  [X] Lift Pass collected
+  [ ] Passenger rescued
+  [ ] Cat secured
+  [ ] Train prepared and boarded
+  [ ] MISSION VICTORY
+
+===========================================
+ Location : F3-R4 (Control Room)
+ Energy   : 77/100 [###############.....]
+ Time     : 34/50 [#############.......]
+ Score    : 60
+ Lift 2 emergency trips left: 0
+ Inventory (2/10): Master Key [<], Lift Pass [(]
+===========================================
+
+Command: Game saved to out/savegame.txt.
+
+===========================================
+ Location : F3-R4 (Control Room)
+ Energy   : 77/100 [###############.....]
+ Time     : 34/50 [#############.......]
+ Score    : 60
+ Lift 2 emergency trips left: 0
+ Inventory (2/10): Master Key [<], Lift Pass [(]
+===========================================
+
+Command: You move to F3-R3 (-2 Energy, -1 Time).
+
+===========================================
+ Location : F3-R3 (Animal Room)
+ Energy   : 75/100 [###############.....]
+ Time     : 33/50 [#############.......]
+ Score    : 60
+ Lift 2 emergency trips left: 0
+ Inventory (2/10): Master Key [<], Lift Pass [(]
+===========================================
+
+Command: You move to F3-R2 (-3 Energy, -2 Time).
+
+===========================================
+ Location : F3-R2 (Security Vestibule)
+ Energy   : 72/100 [##############......]
+ Time     : 31/50 [############........]
+ Score    : 60
+ Lift 2 emergency trips left: 0
+ Inventory (2/10): Master Key [<], Lift Pass [(]
+===========================================
+
+Command: You move to F3-R1 (-2 Energy, -1 Time).
+
+===========================================
+ Location : F3-R1 (Stairwell Annex)
+ Energy   : 70/100 [##############......]
+ Time     : 30/50 [############........]
+ Score    : 60
+ Lift 2 emergency trips left: 0
+ Inventory (2/10): Master Key [<], Lift Pass [(]
+===========================================
+
+Command: You move to F2-R1 (-2 Energy, -1 Time).
+
+===========================================
+ Location : F2-R1 (Lounge)
+ Energy   : 68/100 [#############.......]
+ Time     : 29/50 [###########.........]
+ Score    : 60
+ Lift 2 emergency trips left: 0
+ Inventory (2/10): Master Key [<], Lift Pass [(]
+===========================================
+
+Command: You move to F1-R1 (-2 Energy, -1 Time).
+
+===========================================
+ Location : F1-R1 (Entrance Lobby)
+ Energy   : 66/100 [#############.......]
+ Time     : 28/50 [###########.........]
+ Score    : 60
+ Lift 2 emergency trips left: 0
+ Inventory (2/10): Master Key [<], Lift Pass [(]
+===========================================
+
+Command: You move to F1-R2 (-3 Energy, -2 Time).
+
+===========================================
+ Location : F1-R2 (Reception)
+ Energy   : 63/100 [############........]
+ Time     : 26/50 [##########..........]
+ Score    : 60
+ Lift 2 emergency trips left: 0
+ Inventory (2/10): Master Key [<], Lift Pass [(]
+===========================================
+
+Command: You move to F2-R2 (-4 Energy, -3 Time).
+
+===========================================
+ Location : F2-R2 (Archive)
+ Energy   : 59/100 [###########.........]
+ Time     : 23/50 [#########...........]
+ Score    : 60
+ Lift 2 emergency trips left: 0
+ Inventory (2/10): Master Key [<], Lift Pass [(]
+===========================================
+
+Command: You move to F1-R2 (-4 Energy, -3 Time).
+
+===========================================
+ Location : F1-R2 (Reception)
+ Energy   : 55/100 [###########.........]
+ Time     : 20/50 [########............]
+ Score    : 60
+ Lift 2 emergency trips left: 0
+ Inventory (2/10): Master Key [<], Lift Pass [(]
+===========================================
+
+Command: You move to F2-R2 (-4 Energy, -3 Time).
+
+===========================================
+ Location : F2-R2 (Archive)
+ Energy   : 51/100 [##########..........]
+ Time     : 17/50 [######..............]
+ Score    : 60
+ Lift 2 emergency trips left: 0
+ Inventory (2/10): Master Key [<], Lift Pass [(]
+===========================================
+
+Command: You move to F1-R2 (-4 Energy, -3 Time).
+
+===========================================
+ Location : F1-R2 (Reception)
+ Energy   : 47/100 [#########...........]
+ Time     : 14/50 [#####...............]
+ Score    : 60
+ Lift 2 emergency trips left: 0
+ Inventory (2/10): Master Key [<], Lift Pass [(]
+===========================================
+
+Command: You move to F2-R2 (-4 Energy, -3 Time).
+
+===========================================
+ Location : F2-R2 (Archive)
+ Energy   : 43/100 [########............]
+ Time     : 11/50 [####................]
+ Score    : 60
+ Lift 2 emergency trips left: 0
+ Inventory (2/10): Master Key [<], Lift Pass [(]
+===========================================
+
+Command: You move to F1-R2 (-4 Energy, -3 Time).
+
+===========================================
+ Location : F1-R2 (Reception)
+ Energy   : 39/100 [#######.............]
+ Time     : 8/50 [###.................]
+ Score    : 60
+ Lift 2 emergency trips left: 0
+ Inventory (2/10): Master Key [<], Lift Pass [(]
+===========================================
+
+Command: You move to F2-R2 (-4 Energy, -3 Time).
+
+===========================================
+ Location : F2-R2 (Archive)
+ Energy   : 35/100 [#######.............]
+ Time     : 5/50 [##..................]
+ Score    : 60
+ Lift 2 emergency trips left: 0
+ Inventory (2/10): Master Key [<], Lift Pass [(]
+===========================================
+
+Command: You move to F1-R2 (-4 Energy, -3 Time).
+
+===========================================
+ Location : F1-R2 (Reception)
+ Energy   : 31/100 [######..............]
+ Time     : 2/50 [....................]
+ Score    : 60
+ Lift 2 emergency trips left: 0
+ Inventory (2/10): Master Key [<], Lift Pass [(]
+===========================================
+
+Command: You move to F2-R2 (-4 Energy, -3 Time).
+
+===========================================
+ Location : F2-R2 (Archive)
+ Energy   : 27/100 [#####...............]
+ Time     : 0/50 [....................]
+ Score    : 60
+ Lift 2 emergency trips left: 0
+ Inventory (2/10): Master Key [<], Lift Pass [(]
+===========================================
+
+--- OBJECTIVES ---
+  [X] Master Key collected
+  [X] Clue digit 4 found
+  [ ] Clue digit 2 found
+  [ ] Clue digit 7 found
+  [ ] Cabinet unlocked
+  [ ] Train Key acquired
+  [X] Fuse installed
+  [X] Lift Pass collected
+  [ ] Passenger rescued
+  [ ] Cat secured
+  [ ] Train prepared and boarded
+  [ ] MISSION VICTORY
+
+===========================================
+ MISSION FAILED - you ran out of Energy or Time.
+ Final score: 60
+===========================================
+Summary written to out/game_summary.txt.
